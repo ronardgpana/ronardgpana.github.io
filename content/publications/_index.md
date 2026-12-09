@@ -7,7 +7,7 @@ description: "Journal articles, book chapters and conference papers by Ronard G.
 
 * **Ronard Paña**, Louis Angelo Danao, Jon Dewitt Dalisay. ["Scalable Multi-Agent Reinforcement Learning for Wind Farm Layout Optimization."](https://ieeexplore.ieee.org/document/11760036) In *2026 IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS)*, IEEE Xplore **(2026)**. <br>
   <a href="https://ieeexplore.ieee.org/document/11760036"><<img src="https://shields.io" alt="IEEE paper"/></a>
-  <a href="https://doi.org/10.1109/EAIS69050.2026.11760036"><img src="https://img.shields.io/badge/DOI-10.1007%2F978--3--032--29382--4__1-4A5568?style=flat-square" alt="DOI"/></a>
+  <a href="https://doi.org/10.1109/EAIS69050.2026.11760036"><img src="https://img.shields.io/badge/DOI-10.1109%2FEAIS69050.2026.11760036-4A5568?style=flat-square" alt="DOI"/></a>
 <br><br>
 
 * Keen Cabalse, Philip John Paul Credo, Metchie Ulan-ulan, Ralph Roland Pagalan, Roseben Bañez, and **Ronard Paña**. ["Energy from Hybrid Rice: Biomass and Biochar Properties of Oryza Sativa var. Longping 2096 Rice Husk."](https://link.springer.com/chapter/10.1007/978-3-032-29382-4_1) In *Towards Sustainable Geographies with Net Zero Carbon Economy*, Springer Nature: Environmental Science and Engineering **(2026)**. <br>
