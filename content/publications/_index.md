@@ -6,7 +6,7 @@ description: "Journal articles, book chapters and conference papers by Ronard G.
 ## Publications
 
 * **Ronard Paña**, Louis Angelo Danao, Jon Dewitt Dalisay. ["Scalable Multi-Agent Reinforcement Learning for Wind Farm Layout Optimization."](https://ieeexplore.ieee.org/document/11760036) In *2026 IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS)*, IEEE Xplore **(2026)**. <br>
-  <a href="https://ieeexplore.ieee.org/document/11760036"><img src="https://img.shields.io/badge/IEEE-Read_Paper-00629B" alt="IEEE paper"/></a>
+  <a href="https://ieeexplore.ieee.org/document/11760036"><img src="https://img.shields.io/badge/IEEE-Read_Article-00629B" alt="IEEE paper"/></a>
   <a href="https://doi.org/10.1109/EAIS69050.2026.11760036"><img src="https://img.shields.io/badge/DOI-10.1109%2FEAIS69050.2026.11760036-4A5568?style=flat-square" alt="DOI"/></a>
 <br><br>
 
